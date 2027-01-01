@@ -4,7 +4,7 @@
   <img src="./tomastech-website.png" width="100%" alt="Visit tomas.tech">
 </a>
 
-# Hey, I’m Tomato 🍅
+# Hey, I’m Tomato 🍅 🥬
 
 **Principal Software Engineer at Sophos, based on the French Riviera.**
 
